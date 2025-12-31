@@ -1,0 +1,6 @@
+
+{
+  "name": "Efficient and Secure Authentication for IoT Devices",
+  "description": "Complete research simulation suite for IoT security featuring ASCON-128 AEAD and Adaptive Risk-Based Authentication implemented in Python.",
+  "requestFramePermissions": []
+}
